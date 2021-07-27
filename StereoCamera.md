@@ -1,4 +1,4 @@
-# Waveshare-Stereo-Camera wiki!
+# Stereo Camera
 ## Connecting to the camera
 To connect to the camera just create a camera object, this will automatically try to connect to the camera at the given ports
 
