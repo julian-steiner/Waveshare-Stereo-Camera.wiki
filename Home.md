@@ -6,6 +6,6 @@
 
 [Depth Map Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/DepthImage#depth-map)
 
-[Calibration Config](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereo-image)
+[Calibration Config](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration-Configuration-file#configuration-file)
 
 [Camera Calibration](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereo-image)
