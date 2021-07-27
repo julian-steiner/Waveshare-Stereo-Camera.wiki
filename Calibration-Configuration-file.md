@@ -1,4 +1,4 @@
-#Configuration File
+# Configuration File
 
 The configuration how to calibrate the camera is stored in an xml or yml format
 
