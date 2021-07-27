@@ -33,3 +33,9 @@ The stream has to be terminated before the end of the code to prevent errors
     // Do something
 
     camera.endVideoStream();
+
+## Creating a [depth map](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/DepthImage#depth-map)
+For this step it is recommended that the camera is calibrated and the calibration is loaded otherwise the depth maps may be unusable
+The [depthMaps](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/DepthImage#depth-map) are handled like the stereoImage but they are only one image and get saved to the directory provided 
+
+    waveshare::DepthImage depthMap = camera.generateDepthMap();
