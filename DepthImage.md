@@ -1,9 +1,9 @@
 # Depth Map
-The basic functions like saving, loading and showing are identical to the ones of the [StereoImage](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/DepthImage#depth-map)
+The basic functions like saving, loading and showing are identical to the ones of the [StereoImage](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereo-image)
 
 Depth Maps get saved directly to the location provided unlike the StereoImages and are loaded from this exact location
 
-## Converting a [StereoImage](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/DepthImage#depth-map) to a depthMap
+## Converting a [StereoImage](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereo-image) to a depthMap
 
     waveshare::StereoImage image;
 
