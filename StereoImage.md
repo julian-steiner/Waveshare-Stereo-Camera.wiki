@@ -1,4 +1,4 @@
-# StereoImage
+# Stereo image
 
 ## Showing an image
 
