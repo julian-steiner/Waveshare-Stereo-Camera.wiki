@@ -19,7 +19,7 @@ The camera captures rectified stereo images when a calibration is loaded
     camera.loadCalibrationData("calibration/CameraCalibration.xml");
 
 ## Reading single images from the camera
-The images are stored in StereoImage objects which have functions for showing them and saving them to files
+The images are stored in [Stereo Image](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereoimage) objects which have functions for showing them and saving them to files
 
     waveshare::StereoImage image;
     image = camera.read();
