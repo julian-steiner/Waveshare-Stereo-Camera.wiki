@@ -1,3 +1,4 @@
 # Welcome to the Waveshare-Stereo-Camera wiki!
 ## Links to pages
 [Stereo Camera Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoCamera#stereo-camera)
+[Stereo Image Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereoimage)
