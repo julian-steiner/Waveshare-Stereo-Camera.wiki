@@ -4,7 +4,7 @@ This simplyfies the calibration a lot by just having to call two functions
 
 ## Generating calibration images
 For the generation of the images, you will need a chessboard which can be used for camera calibration
-It is also neccessary to have a calibration config file in the folder
+It is also neccessary to have a [calibration config](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration-Configuration-file#configuration-file) file in the folder
 
 It is important that the calibration resolution is the same as the resolution of the application afterwards
 
@@ -21,7 +21,7 @@ This program will start a video Stream of the camera and when you press enter, t
     waveshare::calibrationAssistant::generateCalibrationImages(&camera);
 
 ## Calibrating the camera
-To calibrate the camera you have to have a config file and the images for the calibration have to be generated. 
+To calibrate the camera you have to have a [config file](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration-Configuration-file#configuration-file) and the images for the calibration have to be generated. 
 
 Furthermore you need to have an empty xml or yml file present to save the calibration to.
 
