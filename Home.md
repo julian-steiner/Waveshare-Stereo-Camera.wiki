@@ -5,15 +5,31 @@ To connect to the camera just create a camera object, this will automatically tr
     #include <StereoCamera.h>
     waveshare::StereoCamera camera(2, 4);
 
+## Set the resolution of the camera
+You can manually set the resolution of the camera, the maximum resolution is 720p
+The code examples and the example calibration is for a resolution of 720p
+
+    camera.setResolution({1280, 720});
+
+## Loading calibration data from previous calibrations
+Provide the camera calibration file in xml or yml format
+Without loading a calibration file, you get the raw images from the sensors which could be distorted by the lenses
+The camera captures rectified stereo images when a calibration is loaded
+
+    camera.loadCalibrationData("calibration/CameraCalibration.xml");
+
 ## Reading single images from the camera
 The images are stored in StereoImage objects which have functions for showing them and saving them to files
-The images are saved to the following two paths imageDir\right\ and imageDir\left\, these two folders have to be created in order for the program to save the images
 
     waveshare::StereoImage image;
     image = camera.read();
 
-    // Showing an image
-    image.show("Image1");
+## Creating a video stream
+The library provides a function to start a video stream in a separate thread enabling the user to execute code while the stream is running
+The stream has to be terminated before the end of the code to prevent errors
 
-    // Saving an image
-    img.saveToFile("images/", "testImage.png");
+    camera.startVideoStream("Stream Name");
+
+    // Do something
+
+    camera.endVideoStream();
