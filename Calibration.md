@@ -1,6 +1,6 @@
 # Calibrating the camera
 For calibration you can use the calibrationAssistant provided by the library 
-This simplyfies the calibration a lot by just having to call two functions
+This simplifyes the calibration a lot by just having to call two functions
 
 ## Generating calibration images
 For the generation of the [images](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereo-image), you will need a chessboard which can be used for camera calibration
