@@ -3,7 +3,7 @@ For calibration you can use the calibrationAssistant provided by the library
 This simplyfies the calibration a lot by just having to call two functions
 
 ## Generating calibration images
-For the generation of the images, you will need a chessboard which can be used for camera calibration
+For the generation of the [images](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereo-image), you will need a chessboard which can be used for camera calibration
 It is also neccessary to have a [calibration config](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration-Configuration-file#configuration-file) file in the folder
 
 It is important that the calibration resolution is the same as the resolution of the application afterwards
