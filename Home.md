@@ -4,4 +4,4 @@
 
 [Stereo Image Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereoimage)
 
-[Depth Map Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereoimage)
+[Depth Map Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/DepthImage#depth-map)
