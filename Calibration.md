@@ -1,4 +1,4 @@
-#Calibrating the camera
+# Calibrating the camera
 For calibration you can use the calibrationAssistant provided by the library 
 This simplyfies the calibration a lot by just having to call two functions
 
