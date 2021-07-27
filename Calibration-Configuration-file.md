@@ -1,6 +1,6 @@
 # Configuration File
 
-The configuration how to calibrate the camera is stored in an xml or yml format
+The configuration how to [calibrate](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration#calibrating-the-camera) the camera is stored in an xml or yml format
 
 # Creating a default configuration file
 
