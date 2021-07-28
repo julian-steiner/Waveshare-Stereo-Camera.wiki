@@ -9,3 +9,5 @@
 [Calibration Config](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration-Configuration-file#configuration-file)
 
 [Camera Calibration](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration#calibrating-the-camera)
+
+## Background Information
