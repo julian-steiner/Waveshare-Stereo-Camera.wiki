@@ -17,6 +17,6 @@ The images are then automatically loaded into the stereoImage
 
 ## Combining the two images
 If desired there is also the possibility of getting a combined image which basically is an overlay of both images
-This returns an opencv image
+This returns an [opencv image](https://docs.opencv.org/4.5.2/d3/d63/classcv_1_1Mat.html)
 
     cv::Mat combined = image.getCombinedImage();
