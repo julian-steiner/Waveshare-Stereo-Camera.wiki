@@ -11,3 +11,5 @@
 [Camera Calibration](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration#calibrating-the-camera)
 
 ## Background Information
+
+[Stereo Vision Background](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Stereo-vision-background#stereo-vision)
