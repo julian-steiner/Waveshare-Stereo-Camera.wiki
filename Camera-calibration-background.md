@@ -47,29 +47,18 @@ The fist step of the calibration is to load in all the images from the folder sp
     double CalibrationAssistant::calibrateStereoCameraSetup(const StereoImageObjectPoints& objectPoints, const StereoImageImagePoints& imagePoints, StereoCameraIntrinsics& intrinsics, StereoCameraExtrinsics& extrinsics, const cv::Size& imageSize, const int& flags)
     {
         // Calibrate both cameras
-        double leftError = calibrateIntrinsics(objectPoints, imagePoints.imagePointsLeft, intrinsics.left, extrinsics.left, imageSize, 
-        flags);
-        double rightError = calibrateIntrinsics(objectPoints, imagePoints.imagePointsRight, intrinsics.right, extrinsics.right, imageSize, 
-        flags);
+        double leftError = calibrateIntrinsics(objectPoints, imagePoints.imagePointsLeft, intrinsics.left, extrinsics.left, imageSize, flags);
+        double rightError = calibrateIntrinsics(objectPoints, imagePoints.imagePointsRight, intrinsics.right, extrinsics.right, imageSize, flags);
 
         // Generate new, refined camera matrixes 
-        // Choose the calibration of the camera with the lower error for the whole setup because the cameras are the same
-        if (leftError <= rightError)
-        {
-            computeNewCameraMatrix(intrinsics.left, imageSize);
-            intrinsics.right = intrinsics.left;
-        }
-        else
-        {
-            computeNewCameraMatrix(intrinsics.right, imageSize);
-            intrinsics.right = intrinsics.left;
-        }
+        // Choose the calibration of the camera with the lower error for the whole setup because the cameras are the same (in code snippet up the page)
 
         // Calibrate the camera as a stereo setup
-        int stereoFlags = cv::CALIB_FIX_INTRINSIC + cv::CALIB_SAME_FOCAL_LENGTH + cv::CALIB_ZERO_TANGENT_DIST;
-        cv::TermCriteria stereoCriteria = cv::TermCriteria(cv::TermCriteria::EPS+cv::TermCriteria::MAX_ITER, 30, 1e-6);
-
         double error = calibrateStereoCamera(objectPoints, imagePoints, intrinsics, extrinsics, imageSize, stereoFlags, stereoCriteria);
 
         return error;
     }
+
+The first step is to calibrate both camera intrinsics. After this you can begin with the calibration of the whole setup and in this step you only determine the extrinsic matrices of the right to the left camera. 
+
+Then you can compute the rectification transform and the stereoMap which is used to rectify and undistort both images. 
