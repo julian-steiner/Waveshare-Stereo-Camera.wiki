@@ -26,3 +26,18 @@ The extrinsic factors of a stereo camera are the displacement and rotation of th
 # Implementation
 To calibrate a stereo camera 
 
+    void CalibrationAssistant::computeCalibrationMatrices(const std::string& outputFilePath)
+    {
+        // Variable definitions (skipped in this snippet)
+
+        // Generating the image and object points for the calibration
+        loadImages(config, images);
+        generateDefaultObjectPoint(config, objp);
+        generateImagePoints(imagePoints, objectPoints, images, config, objp);
+
+        // calibrating the camera
+        double error = calibrateStereoCameraSetup(objectPoints, imagePoints, intrinsics, extrinsics, images.at(0).image1.size(), flags);
+        computeStereoRectification(intrinsics, extrinsics, rect, images.at(0).image1.size());
+        computeStereoMap(intrinsics, rect, images.at(0).image1.size(), stereoMap);
+        saveCalibrationData(outputFilePath, intrinsics, stereoMap, rect);
+    }
