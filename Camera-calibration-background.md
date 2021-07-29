@@ -24,7 +24,7 @@ In this project the same intrinsic coefficients are used for both cameras becaus
 The extrinsic factors of a stereo camera are the displacement and rotation of the right to the left camera. This information is important for computing the disparities and later calculating depth. 
 
 # Implementation
-To calibrate a stereo camera 
+The calibration of a stereo camera include more than just calculating the calibration matrices. Computing the rectification transform and the stereo maps is a crucial step when [calibrating](https://docs.opencv.org/4.5.2/dc/dbb/tutorial_py_calibration.html) a stereo camera. 
 
     void CalibrationAssistant::computeCalibrationMatrices(const std::string& outputFilePath)
     {
@@ -41,3 +41,6 @@ To calibrate a stereo camera
         computeStereoMap(intrinsics, rect, images.at(0).image1.size(), stereoMap);
         saveCalibrationData(outputFilePath, intrinsics, stereoMap, rect);
     }
+
+The fist step of the calibration is to load in all the images from the folder specified. After this, you have to generate the image and world points (more detailed explanation on the opencv documentation) for the calibration. With them you can compute the projection matrices. The next step is then to calibrate the camera setup. 
+
