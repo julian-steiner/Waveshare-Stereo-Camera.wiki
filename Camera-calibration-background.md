@@ -44,3 +44,32 @@ The calibration of a stereo camera include more than just calculating the calibr
 
 The fist step of the calibration is to load in all the images from the folder specified. After this, you have to generate the image and world points (more detailed explanation on the opencv documentation) for the calibration. With them you can compute the projection matrices. The next step is then to calibrate the camera setup. 
 
+    double CalibrationAssistant::calibrateStereoCameraSetup(const StereoImageObjectPoints& objectPoints, const StereoImageImagePoints& imagePoints, StereoCameraIntrinsics& intrinsics, StereoCameraExtrinsics& extrinsics, const cv::Size& imageSize, const int& flags)
+    {
+        // Calibrate both cameras
+        double leftError = calibrateIntrinsics(objectPoints, imagePoints.imagePointsLeft, intrinsics.left, extrinsics.left, imageSize, 
+        flags);
+        double rightError = calibrateIntrinsics(objectPoints, imagePoints.imagePointsRight, intrinsics.right, extrinsics.right, imageSize, 
+        flags);
+
+        // Generate new, refined camera matrixes 
+        // Choose the calibration of the camera with the lower error for the whole setup because the cameras are the same
+        if (leftError <= rightError)
+        {
+            computeNewCameraMatrix(intrinsics.left, imageSize);
+            intrinsics.right = intrinsics.left;
+        }
+        else
+        {
+            computeNewCameraMatrix(intrinsics.right, imageSize);
+            intrinsics.right = intrinsics.left;
+        }
+
+        // Calibrate the camera as a stereo setup
+        int stereoFlags = cv::CALIB_FIX_INTRINSIC + cv::CALIB_SAME_FOCAL_LENGTH + cv::CALIB_ZERO_TANGENT_DIST;
+        cv::TermCriteria stereoCriteria = cv::TermCriteria(cv::TermCriteria::EPS+cv::TermCriteria::MAX_ITER, 30, 1e-6);
+
+        double error = calibrateStereoCamera(objectPoints, imagePoints, intrinsics, extrinsics, imageSize, stereoFlags, stereoCriteria);
+
+        return error;
+    }
