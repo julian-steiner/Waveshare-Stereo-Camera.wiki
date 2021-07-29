@@ -42,7 +42,7 @@ The calibration of a stereo camera include more than just calculating the calibr
         saveCalibrationData(outputFilePath, intrinsics, stereoMap, rect);
     }
 
-The fist step of the calibration is to load in all the images from the folder specified. After this, you have to generate the image and world points (more detailed explanation on the opencv documentation) for the calibration. With them you can compute the projection matrices. The next step is then to calibrate the camera setup. 
+The first step of the calibration is to load in all the images from the folder specified. After this, you have to generate the image and world points (more detailed explanation on the opencv documentation) for the calibration. With them you can compute the projection matrices. The next step is then to calibrate the camera setup. 
 
     double CalibrationAssistant::calibrateStereoCameraSetup(const StereoImageObjectPoints& objectPoints, const StereoImageImagePoints& imagePoints, StereoCameraIntrinsics& intrinsics, StereoCameraExtrinsics& extrinsics, const cv::Size& imageSize, const int& flags)
     {
