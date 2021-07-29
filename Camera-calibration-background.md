@@ -1,0 +1,16 @@
+# Camera Calibration
+In the process of snapping a picture, the 3D world is projected onto a 2D image plane. This projection can be interpreted mathematically and be optimized further to minimize the distortion of the lens. The parameters are divided into intrinsic and extrinsic factors.
+
+![Camera parameters](https://i.stack.imgur.com/AGwu9.jpg)
+
+## Intrinsics
+The intrinsics are tied directly to the camera and lens you are using. Same cameras have equal intrinsic matrices. Intrinsic parameters are the camera matrix and the distortion coefficients. The camera matrix consists of the focal length and the displacement of the image center. The distortion coefficients are optional but include factors like fisheye lenses which tend to have a large distortion on the edges or macro lenses e.g. They are represented in a 4 to 6 dimensional vector depending on the lense. 
+
+In this project the same intrinsic coefficients are used for both cameras because they are the same. 
+
+    Code snippet of the process taking both matrices
+
+
+## Extrinsics
+The extrinsic factors of a stereo camera are the displacement and rotation of the right to the left camera. This information is important for computing the disparities and later calculating depth. 
+
