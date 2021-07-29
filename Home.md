@@ -1,17 +1,17 @@
 # Welcome to the Waveshare-Stereo-Camera wiki!
 ## Code Documentation
-[Stereo Camera Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoCamera#stereo-camera)
+[Stereo Camera Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoCamera)
 
-[Stereo Image Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage#stereoimage)
+[Stereo Image Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/StereoImage)
 
-[Depth Map Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/DepthImage#depth-map)
+[Depth Map Documentation](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/DepthImage)
 
-[Calibration Config](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration-Configuration-file#configuration-file)
+[Calibration Config](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration-Configuration-file)
 
-[Camera Calibration](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration#calibrating-the-camera)
+[Camera Calibration](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Calibration)
 
 ## Background Information
 
-[Stereo Vision Background](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Stereo-vision-background#stereo-vision)
+[Stereo Vision Background](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Stereo-vision-background)
 
 [Camera Calibration Background](https://github.com/julian-steiner/Waveshare-Stereo-Camera/wiki/Camera-calibration-background)
