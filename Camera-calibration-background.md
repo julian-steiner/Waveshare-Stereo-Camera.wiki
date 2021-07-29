@@ -8,9 +8,21 @@ The intrinsics are tied directly to the camera and lens you are using. Same came
 
 In this project the same intrinsic coefficients are used for both cameras because they are the same. 
 
-    Code snippet of the process taking both matrices
+    if (leftError <= rightError)
+    {
+        computeNewCameraMatrix(intrinsics.left, imageSize);
+        intrinsics.right = intrinsics.left;
+    }
+    else
+    {
+        computeNewCameraMatrix(intrinsics.right, imageSize);
+        intrinsics.right = intrinsics.left;
+    }
 
 
 ## Extrinsics
 The extrinsic factors of a stereo camera are the displacement and rotation of the right to the left camera. This information is important for computing the disparities and later calculating depth. 
+
+# Implementation
+To calibrate a stereo camera 
 
