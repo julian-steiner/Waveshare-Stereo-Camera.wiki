@@ -1,7 +1,7 @@
 # Stereo Vision
 
 ## Stereo vision in nature
-Basically all animals with two eyes use stereo vision to estimate depth. Us humans are an excellent example of this. Our brain is able to compute depth information just out of the two overlaying images of our eyes. The principle is basically the same as in this code and every other implementation of stereo vision on a camera. 
+Basically all animals with two eyes use stereo vision to estimate depth. Humans are an excellent example of this. Our brain is able to compute depth information just out of the two overlaying images of our eyes. The principle is basically the same as in this code and every other implementation of stereo vision on a camera. 
 
 ## Stereo vision in computer science
 The same principle is used in computer vision. The images have to be rectified first in order to align the images horizontally. Then we can compute the disparity of which we can estimate the depth of the image. 
